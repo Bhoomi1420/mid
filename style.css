@@ -1,0 +1,78 @@
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: beige;
+    height: 100vh;
+}
+.profilecard{
+    background-color: black;
+    height: 450px;
+    width: 350px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 20%;
+    flex-direction: column;
+}
+.imageshow{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    align-items: center;
+    display: flex;
+    overflow: hidden;
+    margin-top: 15%;
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+.icons{
+    background-color: aliceblue;
+    width: 250px;
+    height: 50px;
+    border-radius: 8%;
+    margin-top: 20%;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+
+}
+button{
+    background-color:aliceblue;
+    color: black;
+    height: 30px;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 10%;
+    cursor: pointer;
+}
+button:active{
+    scale: 2;
+}
+
+#toggle:checked ~ .profilecard {
+    display: none;
+}
+
+#toggle {
+    display: none;
+}
+
+
+#toggle:checked ~ .open {
+    display: block;
+}
+
+.open {
+    display: none;
+}
+
+#toggle:checked ~ .close {
+    display: none;
+}
